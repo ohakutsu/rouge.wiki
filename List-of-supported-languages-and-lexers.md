@@ -1,4 +1,4 @@
-Here the list of the supported languages and lexers. Feel free to write your own submitting a pull request ! COntributions are welcome : 
+Here the list of the supported languages and lexers. Feel free to write your own submitting a pull request ! Contributions are welcome : 
 
 * C
 * Clojure
