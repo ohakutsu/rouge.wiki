@@ -7,6 +7,7 @@ Here the list of the supported languages and lexers. Feel free to write your own
 * Conf
 * C++
 * CSS
+* Cucumber/Gherkin
 * ERb
 * Factor
 * Groovy
@@ -15,14 +16,20 @@ Here the list of the supported languages and lexers. Feel free to write your own
 * Haskell
 * HTML
 * IO
+* Ini
 * Java
 * Javascript
 * JSON
+* Literate Haskell
+* Literate CoffeeScript
+* Lua
+* LLVM
 * Makefile syntax
 * Markdown
 * Nginx configuration files
 * Perl
 * PHP
+* Puppet
 * Python
 * Ruby
 * Rust
@@ -33,6 +40,7 @@ Here the list of the supported languages and lexers. Feel free to write your own
 * Smaltalk
 * SQL
 * Tcl
+* TOML
 * Tex
 * VimL
 * XML
