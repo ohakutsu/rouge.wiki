@@ -8,7 +8,9 @@ Here the list of the supported languages and lexers. Feel free to write your own
 * C++
 * CSS
 * Cucumber/Gherkin
+* Elixir
 * ERb
+* Erlang
 * Factor
 * Groovy
 * HAML
@@ -31,6 +33,7 @@ Here the list of the supported languages and lexers. Feel free to write your own
 * PHP
 * Puppet
 * Python
+* Racket
 * Ruby
 * Rust
 * Sass/Scss
