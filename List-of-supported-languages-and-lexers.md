@@ -28,7 +28,11 @@ Here the list of the supported languages and lexers. Feel free to write your own
 * LLVM
 * Makefile syntax
 * Markdown
+* MATLAB
+* Moonscript
 * Nginx configuration files
+* Objective-C
+* OCaml
 * Perl
 * PHP
 * Puppet
@@ -37,11 +41,13 @@ Here the list of the supported languages and lexers. Feel free to write your own
 * Ruby
 * Rust
 * Sass/Scss
+* Scala
 * Scheme
 * Sed
 * Shell
 * Smaltalk
 * SQL
+* Standard ML (SML)
 * Tcl
 * TOML
 * Tex
