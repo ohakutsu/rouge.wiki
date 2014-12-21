@@ -1,6 +1,6 @@
 Here the list of the supported languages and lexers. Feel free to write your own submitting a pull request ! Contributions are welcome.
 
-Note that the canonical, always-up-to-date list of lexers can be found at http://rouge.jayferd.us/demo , or by running `rougify list`. 
+Note that the canonical, always-up-to-date list of lexers can be found by running `rougify list`. 
 
 * apache: configuration files for Apache web server
 * applescript: The AppleScript scripting language by Apple Inc. (http://developer.apple.com/applescript/) [aliases: applescript]
