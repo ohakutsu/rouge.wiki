@@ -7,18 +7,19 @@ Note that the canonical, always-up-to-date list of lexers can be found by runnin
 * c: The C programming language
 * clojure: The Clojure programming language (clojure.org) [aliases: clj,cljs]
 * coffeescript: The Coffeescript programming language (coffeescript.org) [aliases: coffee,coffee-script]
-* common_lisp: The Common Lisp variant of Lisp (common-lisp.net) [aliases: cl,common-lisp]
+* common_lisp: The Common Lisp variant of Lisp (common-lisp.net) [aliases: cl,common-lisp,elisp,emacs-lisp]
 * conf: A generic lexer for configuration files [aliases: config,configuration]
 * cpp: The C++ programming language [aliases: c++]
 * csharp: a multi-paradigm language targeting .NET [aliases: c#,cs]
 * css: Cascading Style Sheets, used to style web pages
 * dart: The Dart programming language (dartlang.com)
 * diff: Lexes unified diffs or patches [aliases: patch,udiff]
-* elixir: Elixir language (elixir-lang.org)
+* elixir: Elixir language (elixir-lang.org) [aliases: elixir,exs]
 * erb: Embedded ruby template files [aliases: eruby,rhtml]
 * erlang: The Erlang programming language (erlang.org) [aliases: erl]
 * factor: Factor, the practical stack language (factorcode.org)
 * gherkin: A business-readable spec DSL ( github.com/cucumber/cucumber/wiki/Gherkin ) [aliases: cucumber,behat]
+* glsl: The GLSL shader language
 * go: The Go programming language (http://golang.org) [aliases: go,golang]
 * groovy: The Groovy programming language (groovy.codehaus.org)
 * haml: The Haml templating system for Ruby (haml.info) [aliases: HAML]
@@ -31,6 +32,8 @@ Note that the canonical, always-up-to-date list of lexers can be found by runnin
 * java: The Java programming language (java.com)
 * javascript: JavaScript, the browser scripting language [aliases: js]
 * json: JavaScript Object Notation (json.org)
+* json-doc: JavaScript Object Notation with extenstions for documentation
+* liquid: Liquid is a templating engine for Ruby (liquidmarkup.org)
 * literate_coffeescript: Literate coffeescript [aliases: litcoffee]
 * literate_haskell: Literate haskell [aliases: lithaskell,lhaskell,lhs]
 * llvm: The LLVM Compiler Infrastructure (http://llvm.org/)
@@ -46,6 +49,8 @@ Note that the canonical, always-up-to-date list of lexers can be found by runnin
 * perl: The Perl scripting language (perl.org) [aliases: pl]
 * php: The PHP scripting language (php.net) [aliases: php,php3,php4,php5]
 * plaintext: A boring lexer that doesn't highlight anything [aliases: text]
+* powershell: powershell [aliases: posh]
+* praat: The Praat scripting language (praat.org)
 * prolog: The Prolog programming language (http://en.wikipedia.org/wiki/Prolog) [aliases: prolog]
 * properties: .properties config files for Java
 * puppet: The Puppet configuration management language (puppetlabs.org) [aliases: pp]
@@ -69,6 +74,7 @@ Note that the canonical, always-up-to-date list of lexers can be found by runnin
 * tcl: The Tool Command Language (tcl.tk)
 * tex: The TeX typesetting system [aliases: TeX,LaTeX,latex]
 * toml: the TOML configuration format (https://github.com/mojombo/toml)
+* tulip: The tulip programming language http://github.com/jneen/tulip [aliases: tlp]
 * vb: Visual Basic [aliases: visualbasic]
 * viml: VimL, the scripting language for the Vim editor (vim.org) [aliases: vim,vimscript,ex]
 * xml: <desc for="this-lexer">XML</desc>
