@@ -12,6 +12,7 @@ Note that the canonical, always-up-to-date list of lexers can be found by runnin
 * cpp: The C++ programming language [aliases: c++]
 * csharp: a multi-paradigm language targeting .NET [aliases: c#,cs]
 * css: Cascading Style Sheets, used to style web pages
+* CowScript: a lexer writing in C# (https://github.com/Jugolo/CowScript)
 * dart: The Dart programming language (dartlang.com)
 * diff: Lexes unified diffs or patches [aliases: patch,udiff]
 * elixir: Elixir language (elixir-lang.org) [aliases: elixir,exs]
