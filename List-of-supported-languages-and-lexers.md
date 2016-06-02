@@ -5,7 +5,7 @@ Note that the canonical, always-up-to-date list of lexers can be found by runnin
 * apache: configuration files for Apache web server
 * applescript: The AppleScript scripting language by Apple Inc. (http://developer.apple.com/applescript/) [aliases: applescript]
 * c: The C programming language
-* ceylon: The Ceylon programming language
+* ceylon: The Ceylon programming language (http;//ceylon-lang.org)
 * clojure: The Clojure programming language (clojure.org) [aliases: clj,cljs]
 * coffeescript: The Coffeescript programming language (coffeescript.org) [aliases: coffee,coffee-script]
 * common_lisp: The Common Lisp variant of Lisp (common-lisp.net) [aliases: cl,common-lisp,elisp,emacs-lisp]
