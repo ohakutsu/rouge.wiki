@@ -27,3 +27,5 @@ Just run `bundle`.
 ### Run the tests, and look at the visual specs
 
 `rake` will run the unit tests, and `bundle exec rackup` will start a server for visually inspecting lexer output.
+
+:)
