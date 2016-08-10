@@ -20,6 +20,7 @@ Note that the canonical, always-up-to-date list of lexers can be found by runnin
 * erb: Embedded ruby template files [aliases: eruby,rhtml]
 * erlang: The Erlang programming language (erlang.org) [aliases: erl]
 * factor: Factor, the practical stack language (factorcode.org)
+* fsharp: The F# programming language (http://fsharp.org)
 * gherkin: A business-readable spec DSL ( github.com/cucumber/cucumber/wiki/Gherkin ) [aliases: cucumber,behat]
 * glsl: The GLSL shader language
 * go: The Go programming language (http://golang.org) [aliases: go,golang]
