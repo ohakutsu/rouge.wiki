@@ -54,6 +54,8 @@ Note that in lexers you will access these tokens as constants, as in `Keyword::C
 | Literal.Number.Integer | mi | Integer literals |
 | Literal.Number.Integer.Long | il | Long interger literals |
 | Literal.Number.Oct | mo | Octal literals |
+| Literal.Number.Hex | mx | Hexadecimal literals |
+| Literal.Number.Bin | mb | Binary literals |
 | Operator | o | Operators (commonly `+`, `-`, `/`, `*`) |
 | Operator.Word | ow | Word operators (e.g. `and`)  |
 | Punctuation | p | Punctuation which is not an operator |
