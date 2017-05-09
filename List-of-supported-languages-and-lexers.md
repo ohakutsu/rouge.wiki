@@ -56,6 +56,7 @@ Note that the canonical, always-up-to-date list of lexers can be found by runnin
 * make: Makefile syntax [aliases: makefile,mf,gnumake,bsdmake]
 * markdown: Markdown, a light-weight markup language for authors [aliases: md,mkd]
 * matlab: Matlab [aliases: m]
+* mosel: Optimization language used by Fico's Xpress. (http://www.fico.com/en/products/fico-xpress-optimization-suite/)
 * moonscript: Moonscript (http://www.moonscript.org) [aliases: moon]
 * nasm: Netwide Assembler
 * nginx: configuration files for the nginx web server (nginx.org)
