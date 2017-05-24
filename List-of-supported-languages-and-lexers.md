@@ -22,6 +22,7 @@ Note that the canonical, always-up-to-date list of lexers can be found by runnin
 * d: The D programming language(dlang.org) [aliases: dlang]
 * dart: The Dart programming language (dartlang.com)
 * diff: Lexes unified diffs or patches [aliases: patch,udiff]
+* dot: Graphviz graph description language 
 * eiffel: Eiffel programming language
 * elixir: Elixir language (elixir-lang.org) [aliases: elixir,exs]
 * erb: Embedded ruby template files [aliases: eruby,rhtml]
